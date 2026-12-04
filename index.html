@@ -15,7 +15,7 @@
  box-sizing:border-box;
 }
 :root{
- --red:#26d4ff;
+ --blue:#26d4ff;
  --black:#09090d;
  --white:#fff;
  --gray:#aaa;
@@ -46,7 +46,7 @@ nav{
  font-weight:900;
  letter-spacing:2px;
 }
-.logo span{color:var(--red)}
+.logo span{color:var(--blue)}
 .nav-links{
  display:flex;
  gap:25px;
@@ -82,7 +82,7 @@ nav{
  pointer-events:none;
 }
 .tag{
- color:var(--red);
+ color:var(--blue);
  letter-spacing:5px;
  font-size:12px;
  margin-bottom:25px;
@@ -95,7 +95,7 @@ nav{
  position:relative;
  z-index:1;
 }
-.hero h1 span{color:var(--red)}
+.hero h1 span{color:var(--blue)}
 .hero p{
  color:#bbb;
  max-width:500px;
@@ -108,8 +108,8 @@ nav{
  display:inline-block;
  margin-top:30px;
  padding:16px 28px;
- background:var(--red);
- color:white;
+ background:var(--blue);
+ color:#09090d;
  font-size:12px;
  font-weight:bold;
  letter-spacing:2px;
@@ -129,7 +129,7 @@ section{padding:90px 8%}
  font-weight:900;
  margin-bottom:15px;
 }
-.heading span{color:var(--red)}
+.heading span{color:var(--blue)}
 .sub{
  color:var(--gray);
  margin-bottom:45px;
@@ -150,7 +150,7 @@ section{padding:90px 8%}
 }
 .work:hover{
  transform:translateY(-7px);
- border-color:var(--red);
+ border-color:var(--blue);
 }
 .work img{
  width:100%;
@@ -163,35 +163,67 @@ section{padding:90px 8%}
 .work-info{padding:20px}
 .work-info h3{font-size:20px}
 .work-info p{
- color:var(--red);
+ color:var(--blue);
  font-size:11px;
  margin-top:10px;
  letter-spacing:3px;
 }
 
-/* BIKE SHOWCASE */
-.bike{
+/* VIDEO EDITING */
+.videos-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+ gap:30px;
+}
+.video-card{
+ background:#17171e;
+ border:1px solid #25252b;
+ padding:14px;
+ border-radius:12px;
+ transition:.3s;
+}
+.video-card:hover{
+ border-color:var(--blue);
+ transform:translateY(-5px);
+}
+.video-card video{
+ width:100%;
+ aspect-ratio:9/16;
+ object-fit:contain;
+ background:#000;
+ border-radius:8px;
+ display:block;
+}
+.video-card h3{
+ color:#fff;
+ margin-top:14px;
+ font-size:18px;
+}
+
+/* SPECIAL SHOWCASE (220) */
+.showcase{
  background:linear-gradient(120deg,#17171d,#113647);
  display:grid;
  grid-template-columns:1fr 1fr;
  align-items:center;
  gap:40px;
 }
-.bike h2{
+.showcase h2{
  font-size:clamp(70px,10vw,140px);
- color:var(--red);
+ color:var(--blue);
  line-height:1;
 }
-.bike h3{
+.showcase h3{
  font-size:27px;
  margin:20px 0;
 }
-.bike p{
+.showcase p{
  color:#bbb;
  line-height:1.9;
 }
-.bike img{
+.showcase img{
  width:100%;
+ border-radius:8px;
  display:block;
 }
 
@@ -227,8 +259,8 @@ section{padding:90px 8%}
  color:black;
 }
 .email-btn:hover{
- background:var(--red);
- color:white;
+ background:var(--blue);
+ color:#09090d;
 }
 
 /* FOOTER */
@@ -240,7 +272,7 @@ footer{
  font-size:12px;
  letter-spacing:2px;
 }
-footer span{color:var(--red)}
+footer span{color:var(--blue)}
 
 /* MOBILE */
 @media(max-width:650px){
@@ -261,12 +293,12 @@ footer span{color:var(--red)}
  .work-info{padding:12px}
  .work-info h3{font-size:15px}
  .work-info p{font-size:9px;letter-spacing:1px}
- .bike{
+ .showcase{
   grid-template-columns:1fr;
   gap:30px;
  }
- .bike img{order:-1}
- .bike h3{font-size:22px}
+ .showcase img{order:-1}
+ .showcase h3{font-size:22px}
  .hero:after{font-size:200px}
 }
 </style>
@@ -280,6 +312,7 @@ footer span{color:var(--red)}
  <div class="nav-links">
   <a href="#home">HOME</a>
   <a href="#works">WORKS</a>
+  <a href="#videos">VIDEOS</a>
   <a href="#about">ABOUT</a>
   <a href="#contact">CONTACT</a>
  </div>
@@ -287,44 +320,35 @@ footer span{color:var(--red)}
 
 <!-- HERO -->
 <header class="hero" id="home">
-
  <div class="tag">WELCOME TO MY CREATIVE WORLD</div>
-
  <h1>
   KRISHNA<br>
   <span>CHANDAR KC</span>
  </h1>
-
  <p>
   GRAPHIC DESIGNER & PHOTO MANIPULATION ARTIST.
   I turn ordinary photographs into extraordinary
   visual stories.
  </p>
-
  <a class="btn" href="#works">
   EXPLORE MY WORKS ↗
  </a>
-
 </header>
 
 <!-- PORTFOLIO -->
 <section id="works">
-
  <div class="tag">MY CREATIVE COLLECTION</div>
-
  <h2 class="heading">
   SELECTED <span>WORKS.</span>
  </h2>
-
  <p class="sub">
   Every design tells a different story.
   Welcome to my creative universe.
  </p>
 
  <div class="works">
-
   <div class="work">
-   <img src="file:///C:/Users/acer/Downloads/Picsart_26-09-05_00-08-00-770.jpg%20(1).jpeg" alt="Krishna portrait design">
+   <img src="https://res.cloudinary.com/z8edyakl/image/upload/v1796380319/Picsart_26-09-05_00-08-00-770.jpg_1.jpg" alt="Krishna portrait design">
    <div class="work-info">
     <h3>Portrait Design</h3>
     <p>PHOTO MANIPULATION</p>
@@ -332,7 +356,7 @@ footer span{color:var(--red)}
   </div>
 
   <div class="work">
-   <img src="file:///C:/Users/acer/Downloads/Picsart_26-07-18_15-42-20-098.jpg" alt="Mankatha cinematic poster">
+   <img src="https://res.cloudinary.com/z8edyakl/image/upload/v1796380245/Picsart_26-07-18_15-42-20-098.jpg" alt="Mankatha cinematic poster">
    <div class="work-info">
     <h3>Cinematic Poster</h3>
     <p>POSTER DESIGN</p>
@@ -340,7 +364,7 @@ footer span{color:var(--red)}
   </div>
 
   <div class="work">
-   <img src="file:///C:/Users/acer/Downloads/WhatsApp%20Image%202026-12-04%20at%2012.37.14%20PM.jpeg" alt="Red cinematic portrait">
+   <img src="https://res.cloudinary.com/z8edyakl/image/upload/v1796380311/WhatsApp_Image_2026-12-04_at_12.37.14_PM.jpg" alt="Red cinematic portrait">
    <div class="work-info">
     <h3>Creative Portrait</h3>
     <p>PHOTO EDITING</p>
@@ -348,7 +372,7 @@ footer span{color:var(--red)}
   </div>
 
   <div class="work">
-   <img src="file:///C:/Users/acer/Downloads/Picsart_26-10-11_14-24-54-059.jpg" alt="Bajaj Pulsar 220 poster">
+   <img src="https://res.cloudinary.com/z8edyakl/image/upload/v1796380308/Picsart_26-10-11_14-24-54-059.jpg" alt="Bajaj Pulsar 220 poster">
    <div class="work-info">
     <h3>Pulsar 220</h3>
     <p>VEHICLE AD DESIGN</p>
@@ -356,106 +380,86 @@ footer span{color:var(--red)}
   </div>
 
   <div class="work">
-   <img src="file:///C:/Users/acer/Downloads/WhatsApp%20Image%202026-12-04%20at%2012.45.27%20PM.jpeg" alt="SAI PALLAVI">
+   <img src="https://res.cloudinary.com/z8edyakl/image/upload/v1796380310/WhatsApp_Image_2026-12-04_at_12.45.27_PM.jpg" alt="SAI PALLAVI">
    <div class="work-info">
     <h3>SAI PALLAVI</h3>
-    <p>Acters</p>
+    <p>ACTRESS PORTRAIT</p>
    </div>
   </div>
-
-   </div>
+ </div>
 </section>
 
-<!--section-->
-<section id="video-editing" style="padding: 50px 5%;">
-  <h2 style="color: #ffffff; margin-bottom: 30px;">VIDEO EDITING PROJECT</h2>
+<!-- VIDEO EDITING -->
+<section id="videos">
+ <div class="tag">MOTION & REELS</div>
+ <h2 class="heading">VIDEO <span>PROJECTS.</span></h2>
+ <p class="sub">Dynamic cuts, color grading, and visual storytelling in motion.</p>
 
-  <!-- மேலே 2, கீழே 2 அடுக்கும் Grid அமைப்பு -->
-  <div style="display: grid; grid-template-columns: repeat(3, 260px); gap: 30px;">
-
-    <!-- Video 1 (மேலே இடது) -->
-    <div style="background: rgba(74, 113, 219, 0.667); padding: 12px; border-radius: 12px;">
-      <video controls style="width: 100%; aspect-ratio: 9 / 16; object-fit: contain; background: #000; border-radius: 8px; display: block;">
-        <source src="file:///C:/Users/acer/Downloads/WhatsApp%20Video%202026-12-04%20at%2012.44.29%20PM.mp4" type="video/mp4">
-      </video>
-      <div class="work-info">
-        <h3 style="color: #fff; margin-top: 10px;">My Video Project 1</h3>
-      </div>
-    </div>
-
-    <!-- Video 2 (மேலே வலது) -->
-    <div style="background: rgba(58, 12, 59, 0.397); padding: 12px; border-radius: 12px;">
-      <video controls style="width: 100%; aspect-ratio: 9 / 16; object-fit: contain; background: #000; border-radius: 8px; display: block;">
-        <source src="file:///C:/Users/acer/Downloads/WhatsApp%20Video%202026-12-04%20at%2012.45.04%20PM.mp4" type="video/mp4">
-      </video>
-      <div class="work-info">
-        <h3 style="color: #fff; margin-top: 10px;">My Video Project 2</h3>
-      </div>
-    </div>
-
-    <!-- Video 3 (மேலே வலது) -->
-    <div style="background: rgba(74, 113, 219, 0.667); padding: 12px; border-radius: 12px;">
-      <video controls style="width: 100%; aspect-ratio: 9 / 16; object-fit: contain; background: #000; border-radius: 8px; display: block;">
-        <source src="வீடியோ_3_பெயர்.mp4" type="video/mp4">
-      </video>
-      <div class="work-info">
-        <h3 style="color: #fff; margin-top: 10px;">My Video Project 3</h3>
-      </div>
-    </div>
-
-    <!-- Video 4 (கீழே வலது) -->
-    <div style="background: rgba(58, 12, 59, 0.397); padding: 12px; border-radius: 12px;">
-      <video controls style="width: 100%; aspect-ratio: 9 / 16; object-fit: contain; background: #000; border-radius: 8px; display: block;">
-        <source src="file:///C:/Users/acer/Downloads/WhatsApp%20Video%202026-12-04%20at%2012.48.34%20PM.mp4" type="video/mp4">
-      </video>
-      <div class="work-info">
-        <h3 style="color: #fff; margin-top: 10px;">My Video Project 4</h3>
-      </div>
-    </div>
-
-<!-- Video 5 (கீழே வலது) -->
-    <div style="background: rgba(58, 12, 59, 0.397); padding: 12px; border-radius: 12px;">
-      <video controls style="width: 100%; aspect-ratio: 9 / 16; object-fit: contain; background: #000; border-radius: 8px; display: block;">
-        <source src="file:///C:/Users/acer/Downloads/WhatsApp%20Video%202026-12-04%20at%203.19.58%20PM.mp4" type="video/mp4">
-      </video>
-      <div class="work-info">
-        <h3 style="color: #fff; margin-top: 10px;">My Video Project 4</h3>
-      </div>
-    </div>
-
+ <div class="videos-grid">
+  <div class="video-card">
+   <video controls>
+    <source src="https://res.cloudinary.com/z8edyakl/video/upload/v1796379856/WhatsApp_Video_2026-12-04_at_12.45.04_PM.mp4" type="video/mp4">
+   </video>
+   <h3>My Video Project 1</h3>
   </div>
+
+  <div class="video-card">
+   <video controls>
+    <source src="https://res.cloudinary.com/z8edyakl/video/upload/v1796379827/WhatsApp_Video_2026-12-04_at_12.48.14_PM.mp4" type="video/mp4">
+   </video>
+   <h3>My Video Project 2</h3>
+  </div>
+
+  <div class="video-card">
+   <video controls>
+    <source src="https://res.cloudinary.com/z8edyakl/video/upload/v1796379770/WhatsApp_Video_2026-12-04_at_12.48.34_PM.mp4" type="video/mp4">
+   </video>
+   <h3>My Video Project 3</h3>
+  </div>
+
+  <div class="video-card">
+   <video controls>
+    <source src="https://res.cloudinary.com/z8edyakl/video/upload/v1796379921/WhatsApp_Video_2026-12-04_at_3.19.58_PM.mp4" type="video/mp4">
+   </video>
+   <h3>My Video Project 4</h3>
+  </div>
+
+  <div class="video-card">
+   <video controls>
+    <source src="https://res.cloudinary.com/z8edyakl/video/upload/v1796379887/WhatsApp_Video_2026-12-04_at_12.44.29_PM.mp4" type="video/mp4">
+   </video>
+   <h3>My Video Project 5</h3>
+  </div>
+ </div>
 </section>
 
-<!--  KC -->
-<section class="Krishchandar">
-
+<!-- SPECIAL SHOWCASE -->
+<section class="showcase">
  <div>
   <div class="tag">SPECIAL SHOWCASE</div>
-
   <h2>220.</h2>
-
   <h3>POWER. STYLE. ATTITUDE.</h3>
-
   <p>
    A special creative showcase dedicated to
    motorcycle poster design and visual storytelling.
    Combining powerful visuals with bold typography.
   </p>
-
-  <a class="btn" href="https://www.instagram.com/rayvo_015/"
+  <a class="btn" href="https://instagram.com"
      target="_blank" rel="noopener">
    VIEW MY INSTAGRAM ↗
   </a>
+ </div>
+ <div>
+  <img src="assets/pulsar-220.jpg" alt="Pulsar 220 Showcase">
+ </div>
+</section>
 
 <!-- ABOUT -->
 <section class="about" id="about">
-
  <div class="tag">BEHIND THE DESIGNS</div>
-
  <h2 class="heading">
   ABOUT <span>ME.</span>
  </h2>
-
  <p>
   I'm Krishna Chandar, also known as RAYVO_015.
   I'm passionate about photo designing, cinematic
@@ -465,27 +469,22 @@ footer span{color:var(--red)}
   Every artwork is an opportunity to create
   something unique.
  </p>
-
 </section>
 
 <!-- CONTACT -->
 <section class="contact" id="contact">
-
  <div class="tag">HAVE A PROJECT?</div>
-
  <h2 class="heading">
   LET'S CREATE<br>
   <span>SOMETHING UNIQUE.</span>
  </h2>
-
  <p>
   Have a design project? Let's work together.
  </p>
 
  <div class="contact-buttons">
-
   <a class="btn"
-     href="https://www.instagram.com/rayvo_015/"
+     href="https://instagram.com"
      target="_blank" rel="noopener">
    INSTAGRAM ↗
   </a>
@@ -494,9 +493,7 @@ footer span{color:var(--red)}
      href="mailto:krishnachandar0015@gmail.com">
    SEND AN EMAIL ↗
   </a>
-
  </div>
-
 </section>
 
 <!-- FOOTER -->
